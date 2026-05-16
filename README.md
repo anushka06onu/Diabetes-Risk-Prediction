@@ -80,7 +80,7 @@ streamlit run app.py
 
 The application is deployed on **Streamlit Community Cloud**. You can access it live here:
 
-👉 **[Launch GlucaGuard AI Live](https://diabetes-risk-prediction-anushka.streamlit.app/)** *(Placeholder - Update this link after deploying on Streamlit Cloud)*
+👉 **[Launch GlucaGuard AI Live](https://diabetes-risk-prediction6.streamlit.app/)** *(Placeholder - Update this link after deploying on Streamlit Cloud)*
 
 ---
 
